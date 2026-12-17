@@ -1,5 +1,5 @@
 :root {
-  --vp-font-family-base: Valkyrie, serif;
+  --vp-font-family-base: Valkyrie, "Noto Serif SC", serif;
   --vp-c-brand-1: rgb(27, 132, 197);
   --vp-c-brand-2: rgb(95, 152, 196);
   --vp-c-brand-3: rgb(112, 146, 173);
@@ -13,8 +13,10 @@
 
 @media (min-width: 530px) {
   body {
-    line-height: 1.45;
-    font-size: 20px;
+    line-height: 1.72;
+    font-size: 18px;
+    -webkit-font-smoothing: auto;
+    text-autospace: normal;
   }
 }
 
@@ -78,8 +80,8 @@ mjx-container {
   scrollbar-width: thin;
 }
 
-@font-face { font-family: Valkyrie; font-display: swap; src: url('./fonts/valkyrie_b_regular.woff2') format('woff2'); }
-@font-face { font-family: Valkyrie; font-display: swap; src: url('./fonts/valkyrie_b_italic.woff2') format('woff2'); font-style: italic; }
+@font-face { font-family: Valkyrie; font-display: swap; src: url('./fonts/valkyrie_b_regular.woff2') format('woff2'); size-adjust: 106%; }
+@font-face { font-family: Valkyrie; font-display: swap; src: url('./fonts/valkyrie_b_italic.woff2') format('woff2'); font-style: italic; size-adjust: 106%; }
 
 /* @font-face { font-family: HermesMaia; font-display: swap; src: url('/hermes_maia_4_regular.woff2') format('woff2'); font-weight: 400; }
 @font-face { font-family: HermesMaia; font-display: swap; src: url('/hermes_maia_4_italic.woff2') format('woff2'); font-style: italic; font-weight: 400; }
@@ -164,4 +166,24 @@ header div.wrapper .title {
 
 .vp-doc h1, .vp-doc h2, .vp-doc h3, .vp-doc h4, .vp-doc h5, .vp-doc h6 {
   font-weight: 400;
+  text-wrap: balance;
+}
+
+.vp-doc h3 {
+  font-weight: 600;
+}
+
+/* Typst / LaTeX style measure, justification & optimal line-breaking */
+.vp-doc p,
+.vp-doc li {
+  text-align: justify;
+  text-justify: inter-ideograph;
+  text-wrap: pretty;
+  hyphens: auto;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+.vp-doc strong {
+  font-weight: 600;
 }

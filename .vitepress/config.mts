@@ -173,7 +173,15 @@ export default withMermaid({
       {
         rel: "stylesheet",
         type: "text/css",
-        href: "https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5.1.1/index.min.css",
+        href: "https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.1.1/400.css",
+      },
+    ],
+    [
+      "link",
+      {
+        rel: "stylesheet",
+        type: "text/css",
+        href: "https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.1.1/600.css",
       },
     ],
   ],
